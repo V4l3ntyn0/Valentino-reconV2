@@ -3,7 +3,7 @@
 **Herramienta de reconocimiento sigiloso con anonimato para auditorías de ciberseguridad**
 
 Desarrollada por **José Luis Valentino Hernández**  
-Especialista en Ciberseguridad | ISO 27001 | NIST | 20+ años de experiencia
+Especialista en Ciberseguridad | ISO 27001 | NIST | +20 años de experiencia
 
 ---
 
