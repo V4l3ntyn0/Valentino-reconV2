@@ -1,7 +1,7 @@
 #!/bin/bash
 # ═══════════════════════════════════════════════════════════════════════════════
 # VALENTINO-RECON v2.0 - Red Team Recon Tool by José Luis Valentino Hernández
-# Especialista Ciberseguridad | ISO 27001 | NIST | 20+ años experiencia
+# Especialista Ciberseguridad | ISO 27001 | NIST | +20 años experiencia
 # Instalación: chmod +x valentino-recon.sh && sudo mv valentino-recon.sh /usr/local/bin/valentino-recon
 # Uso: sudo valentino-recon --anon <target> [nmap flags]
 # GitHub: https://github.com/tuusuario/valentino-recon
